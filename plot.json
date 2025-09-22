@@ -1,0 +1,218 @@
+{
+ "geoms": {
+ "geom1_text_plot1": {
+ "geom": "text",
+"classed": "geom1_text_plot1",
+"aes": {
+ "x": "word",
+"y": "word",
+"label": "word",
+"colour": "word",
+"showSelected1": "word" 
+},
+"params": {
+ "parse": false,
+"check_overlap": false,
+"na.rm": false,
+"na.rm": false,
+"showSelected": "word",
+"help_showSelected": "word" 
+},
+"types": {
+ "colour": "rgb",
+"x": "integer",
+"y": "integer",
+"label": "character",
+"showSelected1": "character",
+"PANEL": "integer",
+"group": "character" 
+},
+"chunk_order": [],
+"nest_order": [
+ "showSelected1" 
+],
+"subset_order": [
+ "showSelected1" 
+],
+"chunks": 1,
+"total": 1 
+} 
+},
+"selectors": {
+ "word": {
+ "type": "multiple",
+"legend": true,
+"is.variable.value": false,
+"showSelected": true,
+"selected": [ "Hello", "world!" ],
+"levels": [ "Hello", "world!" ],
+"update": [
+ "geom1_text_plot1" 
+] 
+} 
+},
+"plots": {
+ "plot1": {
+ "panel_margin_lines":     0.25,
+"legend": {
+ "word": {
+ "guide": "legend",
+"geoms": "text",
+"title": "word",
+"class": "word",
+"selector": "word",
+"is_discrete": true,
+"legend_type": "colour",
+"text_size": "8.8pt",
+"title_size": "11pt",
+"entries": [
+ {
+ "textcolour": "#F8766D",
+"textsize":       12,
+"textangle":        0,
+"texthjust":      0.5,
+"textvjust":      0.5,
+"textfamily": "",
+"textfontface":        1,
+"textlineheight":      1.2,
+"label": "Hello" 
+},
+{
+ "textcolour": "#00BFC4",
+"textsize":       12,
+"textangle":        0,
+"texthjust":      0.5,
+"textvjust":      0.5,
+"textfamily": "",
+"textfontface":        1,
+"textlineheight":      1.2,
+"label": "world!" 
+} 
+] 
+} 
+},
+"strips": {
+ "top": [
+ "" 
+],
+"right": [
+ "" 
+],
+"n": {
+ "top":        0,
+"right":        0 
+} 
+},
+"layout": {
+ "PANEL": [ 1 ],
+"ROW": [ 1 ],
+"COL": [ 1 ],
+"SCALE_X": [ 1 ],
+"SCALE_Y": [ 1 ],
+"AXIS_X": [ true ],
+"AXIS_Y": [ true ],
+"coord_fixed": [ false ],
+"width_proportion": [        1 ],
+"height_proportion": [        1 ] 
+},
+"panel_background": {
+ "fill": "#EBEBEB",
+"colour": "transparent",
+"size":      0.5,
+"linetype":        1 
+},
+"panel_border": [],
+"grid_major": {
+ "colour": "#FFFFFF",
+"size":      0.5,
+"linetype":        1,
+"lineend": "butt",
+"loc": {
+ "x": [
+ [
+ 1,
+2 
+] 
+],
+"y": [
+ [
+ 1,
+2 
+] 
+] 
+} 
+},
+"grid_minor": {
+ "colour": "#FFFFFF",
+"size":     0.25,
+"linetype":        1,
+"lineend": "butt",
+"loc": {
+ "x": [
+ [] 
+],
+"y": [
+ [] 
+] 
+} 
+},
+"axis1": {
+ "x": [
+ 1,
+2 
+],
+"xlab": [
+ "Hello",
+"world!" 
+],
+"xrange": [      0.4,      2.6 ],
+"xline": true,
+"xticks": true,
+"y": [
+ 1,
+2 
+],
+"ylab": [
+ "Hello",
+"world!" 
+],
+"yrange": [      0.4,      2.6 ],
+"yline": true,
+"yticks": true 
+},
+"xtitle": "word",
+"strip_text_xsize": "11pt",
+"xsize": "11pt",
+"xangle":        0,
+"xanchor": "middle",
+"ytitle": "word",
+"strip_text_ysize": "11pt",
+"ysize": "11pt",
+"yangle":        0,
+"yanchor": "end",
+"xlabs": [
+ "Hello",
+"world!" 
+],
+"ylabs": [
+ "Hello",
+"world!" 
+],
+"title_size": "13.2pt",
+"options": {
+ "width":      400,
+"height":      400 
+},
+"span": {
+ "rowspan": null,
+"colspan": null,
+"last_in_row": null 
+},
+"geoms": [
+ "geom1_text_plot1" 
+] 
+} 
+},
+"source": "http://fake.link",
+"title": "animint2 demo" 
+}
